@@ -93,7 +93,6 @@ export default function App() {
     const created = await collectionMutations.createCollection.mutateAsync({
       name: normalizedName,
       description: normalizedName === '博主' ? '个人博客、作者主页与内容创作者主页' : undefined,
-      icon: normalizedName === '博主' ? '🧑‍💻' : undefined,
     });
 
     return created.id;

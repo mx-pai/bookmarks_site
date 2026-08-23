@@ -78,7 +78,7 @@ export const BookmarkCard = memo(function BookmarkCard({
   return (
     <article
       data-bookmark-selection-id={bookmark.id}
-      className={`group relative rounded-2xl border bg-card p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-xl data-[selection-preview=true]:border-primary/35 data-[selection-preview=true]:bg-primary/[0.03] data-[selection-preview=true]:shadow-[0_0_0_1px_rgba(59,130,246,0.08)] ${
+      className={`group relative rounded-2xl border bg-card p-4 shadow-sm transition hover:shadow-md hover:border-primary/30 data-[selection-preview=true]:border-primary/35 data-[selection-preview=true]:bg-primary/[0.03] data-[selection-preview=true]:shadow-[0_0_0_1px_rgba(59,130,246,0.08)] ${
         selected ? 'border-primary/70 bg-primary/5 shadow-lg shadow-primary/5' : 'border-border/70'
       }`}
     >
